@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "name": "Leather Bag",
+    "price": 1590
+  },
+  {
+    "id": "2",
+    "name": "Hand Bag",
+    "price": 990
+  },
+  {
+    "id": "3",
+    "name": "Backpack",
+    "price": 1990
+  }
+]
